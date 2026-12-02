@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:30:53.874Z",
+  "generatedAt": "2026-12-02T05:43:36.334Z",
   "classes": [
     {
       "id": 1,
@@ -1011,6 +1011,46 @@
       "value": 4,
       "comment": "",
       "absenceCode": ""
+    },
+    {
+      "studentId": 41,
+      "subjectId": 3,
+      "date": "2026-12-01",
+      "value": 5,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 32,
+      "subjectId": 2,
+      "date": "2026-12-02",
+      "value": 3,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 34,
+      "subjectId": 2,
+      "date": "2026-12-02",
+      "value": 0,
+      "comment": "",
+      "absenceCode": "НП"
+    },
+    {
+      "studentId": 35,
+      "subjectId": 2,
+      "date": "2026-12-02",
+      "value": 3,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 36,
+      "subjectId": 2,
+      "date": "2026-12-02",
+      "value": 4,
+      "comment": "",
+      "absenceCode": ""
     }
   ],
   "homework": [
@@ -1074,6 +1114,14 @@
       "date": "2026-11-25",
       "title": "дз",
       "text": "264,266,268",
+      "attachments": []
+    },
+    {
+      "classId": 4,
+      "subjectId": 2,
+      "date": "2026-12-02",
+      "title": "дз",
+      "text": "271, 273, 275, 278, 280",
       "attachments": []
     }
   ]
