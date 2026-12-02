@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:43:36.334Z",
+  "generatedAt": "2026-12-02T09:32:15.194Z",
   "classes": [
     {
       "id": 1,
@@ -1046,6 +1046,38 @@
     },
     {
       "studentId": 36,
+      "subjectId": 2,
+      "date": "2026-12-02",
+      "value": 4,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 28,
+      "subjectId": 2,
+      "date": "2026-12-02",
+      "value": 5,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 30,
+      "subjectId": 2,
+      "date": "2026-12-02",
+      "value": 5,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 29,
+      "subjectId": 2,
+      "date": "2026-12-02",
+      "value": 4,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 31,
       "subjectId": 2,
       "date": "2026-12-02",
       "value": 4,
