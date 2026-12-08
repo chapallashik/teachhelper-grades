@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:22:41.791Z",
+  "generatedAt": "2026-12-08T07:16:51.434Z",
   "classes": [
     {
       "id": 1,
@@ -1193,6 +1193,14 @@
       "subjectId": 3,
       "date": "2026-12-07",
       "value": 3,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 41,
+      "subjectId": 3,
+      "date": "2026-12-08",
+      "value": 5,
       "comment": "",
       "absenceCode": ""
     }
