@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:51:15.514Z",
+  "generatedAt": "2026-12-14T08:59:24.961Z",
   "classes": [
     {
       "id": 1,
@@ -1341,6 +1341,38 @@
       "value": 0,
       "comment": "",
       "absenceCode": "НП"
+    },
+    {
+      "studentId": 28,
+      "subjectId": 3,
+      "date": "2026-12-14",
+      "value": 5,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 29,
+      "subjectId": 3,
+      "date": "2026-12-14",
+      "value": 5,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 30,
+      "subjectId": 3,
+      "date": "2026-12-14",
+      "value": 5,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 31,
+      "subjectId": 3,
+      "date": "2026-12-14",
+      "value": 4,
+      "comment": "",
+      "absenceCode": ""
     }
   ],
   "homework": [
