@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:21:54.811Z",
+  "generatedAt": "2026-12-23T05:42:18.954Z",
   "classes": [
     {
       "id": 1,
@@ -1469,6 +1469,54 @@
       "value": 5,
       "comment": "",
       "absenceCode": ""
+    },
+    {
+      "studentId": 32,
+      "subjectId": 2,
+      "date": "2026-12-16",
+      "value": 2,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 32,
+      "subjectId": 2,
+      "date": "2026-12-23",
+      "value": 2,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 35,
+      "subjectId": 2,
+      "date": "2026-12-16",
+      "value": 2,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 36,
+      "subjectId": 2,
+      "date": "2026-12-16",
+      "value": 2,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 36,
+      "subjectId": 2,
+      "date": "2026-12-23",
+      "value": 2,
+      "comment": "",
+      "absenceCode": ""
+    },
+    {
+      "studentId": 35,
+      "subjectId": 2,
+      "date": "2026-12-23",
+      "value": 2,
+      "comment": "",
+      "absenceCode": ""
     }
   ],
   "homework": [
@@ -1548,6 +1596,14 @@
       "date": "2026-12-04",
       "title": "",
       "text": "324 в 2\n148 в 8\n37 в 16",
+      "attachments": []
+    },
+    {
+      "classId": 4,
+      "subjectId": 2,
+      "date": "2026-12-23",
+      "title": "287, 288, 289",
+      "text": "",
       "attachments": []
     }
   ]
